@@ -1,0 +1,6 @@
+faster-whisper
+scikit-learn
+pyttsx3
+soundfile
+pypdf
+pandas
